@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container" id="container">
+        <!--dark mode-->
+        <div class="dark-toggle">
+            <label>Dark Mode
+                <input type="checkbox" onclick="toggleDarkMode() "></label>
+        </div>
+
+        <h2>Age Calculator</h2>
+
+        <div class="input-group">
+            <label>Choose Input Method:</label>
+            <!--method chosse-->
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="inputType" value="manual" onclick="showInput('manual')">Manual
+                </label>
+                <label>
+                    <input type="radio" name="inputType" value="picker" onclick="showInput('picker')">Picker
+                </label>
+            </div>
+        </div>
+        <div class="input-group" id="manualInput" style="display: none;">
+            <label>Enter DOB (YYYY-MM-DD):</label>
+            <input type="text" name="" id="manualDOB" placeholder="e.g.2000-05-15">
+        </div>
+
+        <div class="input-group" id="dataPickerInput" style="display: none;">
+            <label>Select DOB:</label>
+            <input type="date" name="" id="pickerDOB">
+        </div>
+        <button onclick="calculateAge()">Calculate Age</button>
+        <div id="result"></div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
